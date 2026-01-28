@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "title": "Smart Phone",
+        "description": "A smartphone is a portable telephone with internet and computing capabilities.",
+        "image": "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg"
+    },
+    {
+        "id": 2,
+        "title": "Laptop or Computer",
+        "description": "A computer is a machine that can be programmed to carry out sequences of arithmetic or logical.",
+        "image": "https://images.pexels.com/photos/18105/pexels-photo.jpg"
+    },
+    {
+        "id": 3,
+        "title": "DSLR Camera",
+        "description": "A digital camera is a camera that uses a digital sensor to record images and videos.",
+        "image": "https://images.pexels.com/photos/51383/photo-camera-subject-photographer-51383.jpeg"
+    },
+    {
+        "id": 4,
+        "title": "Drone",
+        "description": "A drone is an unmanned aerial vehicle (UAV) that is controlled by a computer.",
+        "image": "https://images.pexels.com/photos/8150112/pexels-photo-8150112.jpeg"
+    },
+    {
+        "id": 5,
+        "title": "Smart Watch",
+        "description": "A smartwatch is a wearable device that offers fitness tracking and smartphone connectivity.",
+        "image": "https://images.pexels.com/photos/277394/pexels-photo-277394.jpeg"
+    },
+    {
+        "id": 6,
+        "title": "Tablet",
+        "description": "A tablet is a portable touchscreen computer that is larger than a smartphone.",
+        "image": "https://images.pexels.com/photos/1334597/pexels-photo-1334597.jpeg"
+    },
+    {
+        "id": 7,
+        "title": "Wireless Headphones",
+        "description": "Wireless headphones allow users to listen to audio without cables using Bluetooth technology.",
+        "image": "https://images.pexels.com/photos/3394666/pexels-photo-3394666.jpeg"
+    },
+    {
+        "id": 8,
+        "title": "Gaming Console",
+        "description": "A gaming console is an electronic device used for playing video games.",
+        "image": "https://images.pexels.com/photos/275033/pexels-photo-275033.jpeg"
+    },
+    {
+        "id": 9,
+        "title": "Bluetooth Speaker",
+        "description": "A Bluetooth speaker is a wireless audio device that connects to phones or computers.",
+        "image": "https://images.pexels.com/photos/63703/pexels-photo-63703.jpeg"
+    },
+    {
+        "id": 10,
+        "title": "Action Camera",
+        "description": "An action camera is a compact digital camera designed for recording immersive action footage.",
+        "image": "https://images.pexels.com/photos/163491/action-camera-gopro-hero-4-163491.jpeg"
+    }
+]
